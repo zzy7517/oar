@@ -1,0 +1,85 @@
+docs/runtimes/README.md
+  s_1d23843883e5cd::t_c98bd2a46913d1 34
+packages/oar/assets/brands/fx.svg
+  s_1d23843883e5cd::t_c98bd2a46913d1 1
+.github/runtime-versions.json
+  s_1d23843883e5cd::t_c98bd2a46913d1 36-37,126,136
+docs/design/roadmap.md
+  s_1d23843883e5cd::t_4c93a1006fd719 36
+packages/oar/assets/brands/fx-on-dark.svg
+  s_1d23843883e5cd::t_c98bd2a46913d1 1
+tests/community/ephemeral.test.ts
+  s_1d23843883e5cd::t_4c93a1006fd719 2
+  s_1d23843883e5cd::t_c98bd2a46913d1 9
+packages/cli/README.md
+  s_1d23843883e5cd::t_4c93a1006fd719 24
+packages/oar/src/community/fx/install.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-21
+packages/oar/src/community/fx/installation.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-43
+packages/oar/src/community/index.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 12
+tests/ci-runtime-versions.test.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 34
+tests/list-models-redaction.test.ts
+  s_1d23843883e5cd::t_4c93a1006fd719 9
+  s_1d23843883e5cd::t_c98bd2a46913d1 287
+packages/oar/src/community/fx/failure.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-77
+packages/oar/src/community/fx/session.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-65
+README.md
+  s_1d23843883e5cd::t_4c93a1006fd719 193-197
+  s_1d23843883e5cd::t_0bedfa6ad26080 192
+docs/spec/runtime-matrix.md
+  s_1d23843883e5cd::t_4c93a1006fd719 1092
+  s_1d23843883e5cd::t_c98bd2a46913d1 253,1519
+sea-trial/harness/backends.ts
+  s_1d23843883e5cd::t_995dba86ff8896 251
+  s_1d23843883e5cd::t_fe35e48d0c841e 254
+  s_1d23843883e5cd::t_c98bd2a46913d1 34-35
+  s_1d23843883e5cd::t_bdfed980ea456d 257-258
+  s_1d23843883e5cd::t_4c93a1006fd719 239-250
+tests/community/fx/fx-session.test.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-153
+packages/oar/assets/brands/fx-on-light.svg
+  s_1d23843883e5cd::t_c98bd2a46913d1 1
+packages/oar/README.md
+  s_1d23843883e5cd::t_2a9246789348f4 501
+  s_1d23843883e5cd::t_c98bd2a46913d1 87
+  s_1d23843883e5cd::t_4c93a1006fd719 3,177,382,487,633
+packages/cli/src/runtimes.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 115
+  s_1d23843883e5cd::t_4c93a1006fd719 10
+packages/oar/src/community/fx/options.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-25
+packages/oar/src/community/fx/index.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-46
+sea-trial/harness/fx-aimock.ts
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-57
+docs/runtimes/fx.md
+  s_1d23843883e5cd::t_c98bd2a46913d1 1-186
+docs/runtimes/qwen.md
+  s_1d23843883e5cd::t_c98bd2a46913d1 346-347
+packages/oar/assets/brands/NOTICE.md
+  s_1d23843883e5cd::t_c98bd2a46913d1 28
+docs/development.md
+  s_1d23843883e5cd::t_4c93a1006fd719 151-154
+  s_1d23843883e5cd::t_c98bd2a46913d1 167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cda2286d2eaf57d6d376d91a578e03c292db9cf9",
+  "prompts": {},
+  "sessions": {
+    "s_1d23843883e5cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e1ca2fc-e587-4ad2-a231-c913530b41ed",
+        "model": "zhipu/glm-5.4"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
