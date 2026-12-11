@@ -1,0 +1,30 @@
+docs/design/roadmap.md
+  s_1d23843883e5cd::t_963ddfc5bcfc77 37
+  s_1d23843883e5cd::t_dd79fd04f26f54 36
+docs/development.md
+  s_1d23843883e5cd::t_d7dc43af91c1c6 154
+  s_1d23843883e5cd::t_b99082f7049af1 151-153
+  s_1d23843883e5cd::t_0eaa2d8dfdd362 150
+packages/oar/README.md
+  s_1d23843883e5cd::t_b33e3ef57a5973 84
+docs/spec/runtime-matrix.md
+  s_1d23843883e5cd::t_4294444922999b 1092
+packages/cli/README.md
+  s_1d23843883e5cd::t_5ce381a95c6da9 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d55dfcaf76a0014cb4fc88bbc2e12ab770f0abb",
+  "prompts": {},
+  "sessions": {
+    "s_1d23843883e5cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e1ca2fc-e587-4ad2-a231-c913530b41ed",
+        "model": "zhipu/glm-5.4"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
