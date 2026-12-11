@@ -1,0 +1,24 @@
+packages/oar/src/community/vibe/installation.ts
+  s_1d23843883e5cd::t_93dfdbf8eaa3e6 27-29
+tests/community/vibe/auth.test.ts
+  s_1d23843883e5cd::t_32ca6ad547e47f 100-101
+tests/community/vibe/installation.test.ts
+  s_1d23843883e5cd::t_22327d0b393121 62
+  s_1d23843883e5cd::t_95c2d5477988f0 83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab56a38fc633f0b7252d88f31a6ad8ac21141e11",
+  "prompts": {},
+  "sessions": {
+    "s_1d23843883e5cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e1ca2fc-e587-4ad2-a231-c913530b41ed",
+        "model": "zhipu/glm-5.4"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
