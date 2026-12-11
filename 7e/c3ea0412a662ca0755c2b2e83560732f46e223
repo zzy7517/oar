@@ -1,0 +1,412 @@
+packages/oar/README.md
+  s_1d23843883e5cd::t_49965322a909b9 3,176,381,486,632
+  s_1d23843883e5cd::t_5ad85b21b2bb85 84
+  s_1d23843883e5cd::t_92b7e86d89e00b 183,501,566,568-569,599
+packages/cli/src/runtime-named.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-10
+tests/fixtures/fake-acp-devin.mjs
+  s_1d23843883e5cd::t_92b7e86d89e00b 311-346,353
+sea-trial/harness/backends.ts
+  s_1d23843883e5cd::t_fc17a2267335e2 224-236
+  s_1d23843883e5cd::t_92b7e86d89e00b 32-33
+packages/oar/src/runtimes/pi/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 69,72,90,143,147,150-155,224-225,260
+tests/fixtures/fake-acp-model.mjs
+  s_1d23843883e5cd::t_92b7e86d89e00b 95-96
+tests/codex/codex-session-effort.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 167-170
+README.md
+  s_1d23843883e5cd::t_49965322a909b9 187-191
+  s_1d23843883e5cd::t_f5a96cfc60c808 186
+tests/private-temp-safety.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-79
+tests/rpc-write-throw-cleanup.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-148
+docs/runtimes/qwen.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 346-347
+packages/cli/src/progress.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 63-64,126-130,132-134
+tests/acp/acp-session-effort.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,57-61
+tests/update.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 6-12,14,118-124,126,128-171,209-230
+  s_1d23843883e5cd::t_3d82ea73d96fad 231
+packages/oar/src/community/index.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 11
+tests/cursor/cursor-subprocess-run-cleanup.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-53
+docs/development.md
+  s_1d23843883e5cd::t_d7dc43af91c1c6 150-153
+packages/oar/src/agents/crew.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 94-101,105-110,112,144,146,214-218,222-226,229
+packages/oar/src/observe/tasks.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 69-76
+docs/runtimes/pi.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 10-11,24,1125,1170,1186
+packages/oar/src/contracts/tasks.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 39
+packages/cli/README.md
+  s_1d23843883e5cd::t_22e43f4f7290dd 24
+tests/acp/acp-session-antigravity.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 89-105
+packages/oar/src/runtimes/factory/client.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 137-142
+apps/harbor/store.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 72
+docs/runtimes/claude.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 1070-1075,1775
+packages/cli/src/timeout-option.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-17
+packages/oar/src/runtimes/dsh/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 17,162-164,298
+packages/oar/src/runtimes/pi-durable/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 71
+packages/oar/src/runtimes/cursor/subprocess/child-runner.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 199,205
+packages/oar/src/shared/stream-json/compaction.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 26,29-36
+tests/claude/claude-synthetic-failures.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 66-84
+tests/cli-run-cleanup.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-82
+tests/cli-runtime-named.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-19
+tests/community/ephemeral.test.ts
+  s_1d23843883e5cd::t_f8502344984633 2
+  s_1d23843883e5cd::t_92b7e86d89e00b 8
+packages/cli/src/run.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,6,9-18,32-130,146,148,177
+packages/oar/src/runtimes/devin/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 2,9-28,86-87
+packages/oar/src/shared/abort-fallback.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 7,36
+tests/control-unreachable-after-request.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-94
+tests/dsh/projection.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 316-320,323,325-329
+tests/factory/factory-abort-fallback.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-36
+tests/fixtures/fake-droid.mjs
+  s_1d23843883e5cd::t_92b7e86d89e00b 31,102,108-117
+  s_1d23843883e5cd::t_f2c193a2819450 118-119
+packages/oar/src/runtimes/codex/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 18,70,127-132,189,195,242,291
+packages/oar/src/contracts/index.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 78
+packages/oar/src/observe/stall-observer.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 53,58,64-69
+tests/acp/acp-session-model-usage.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 25,32,36,39,41,48,52
+packages/oar/src/mcp/serve-tools.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 6,231-236,277-279
+apps/harbor/deliveries.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1,233-236,238-240,281-283
+tests/fixtures/update-fixtures.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 54
+tests/harbor-daemon-security.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-68
+experiments/runtime-version-checks/2026-12-09.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-1696
+packages/oar/src/runtimes/codex/ephemeral-queue.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 31,35,46,51,53,61
+tests/harbor-stability.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-88
+tests/bottega/bottega-control-redaction.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-50
+packages/oar/src/community/minimax-code/options.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-27
+package.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 23-27
+packages/oar/src/voyage.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 59,62,66-72,75,79-85
+docs/runtimes/minimax-code.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-187
+packages/oar/src/runtimes/codebuddy/account-control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 69-74
+packages/oar/src/shared/stream-json/result-readback.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 25-27,31,35,44,46,48
+tests/observe-folds.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 116-127
+packages/oar/src/contracts/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 241
+packages/oar/src/runtimes/claude/inventory.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 224-229
+packages/cli/src/index.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 14,16,54,73,146-148,171-172
+docs/runtimes/pi-durable.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 5,53-54,59-62,70,74-76,80
+packages/oar/src/runtimes/pi/rpc/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 10,36,39-40,59-83,86,90,93-96,204,215-225,239
+packages/oar/src/runtimes/factory/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 108-118,130
+packages/cli/src/install.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,116-117
+packages/oar/src/runtimes/factory/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 7,21,57,166-170,173-174,182,200-204,255,269
+packages/oar/src/mcp/http.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 9-17
+packages/oar/src/shared/executable/isolated.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 77-89,91-98
+tests/codex/codex-ephemeral.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 18,25-46,52,62-64,78-82,219-254
+packages/oar/src/runtimes/kimi/kap-projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 49-51
+tests/stall-observer.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 4,106-138
+packages/oar/src/runtimes/cursor/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 94,161,226,255
+tests/cursor/cursor-held-queues.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 80-103
+packages/oar/src/runtimes/dsh/control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 105-111
+packages/oar/src/runtimes/cursor/sdk.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 67-68
+.github/runtime-versions.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 21-22,36-37,140,151
+tests/acp/abort-reset.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-103
+tests/pi/pi-rpc-request-throw-rollback.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-100
+packages/oar/src/agents/subagent.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 10-11,54-59,105,146,156-163,169-180,192-196,237-247,249
+tests/fixtures/acp-session-support.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 63
+experiments/runtime-version-checks/2026-12-10.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-53
+packages/cli/src/upgrade.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 8,131-132
+packages/oar/src/runtimes/codex/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 9,18,179-185,191,193,200,204,208,266
+tests/codex/codex-task-control.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 47,51-52,57-63
+packages/oar/src/runtimes/muse/msp-client.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 159-164
+apps/harbor/daemon.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 2,14-31,121,123,206,232-237,239-241,243-245,247-248,258,262,284-288
+tests/fixtures/fake-cursor-sdk-module.mjs
+  s_1d23843883e5cd::t_92b7e86d89e00b 214-218
+tests/subagents-next-and-concurrency.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-125
+packages/oar/src/shared/acp/records.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 5,189
+tests/ci-runtime-versions.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 33-34
+tests/community/minimax-code/minimax-code-session.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-87
+packages/oar/src/community/minimax-code/index.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-70
+tests/isolated-timer-cleanup.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-27
+tests/factory/factory-request-throw-rollback.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-79
+pnpm-workspace.yaml
+  s_1d23843883e5cd::t_92b7e86d89e00b 9-18
+packages/oar/src/agents/helpers.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 54,57-77,80,83
+docs/runtimes/devin.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 20-24,89-117,206-214
+tests/deliver.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 81
+tests/adapter-held-queue-refusal.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-159
+apps/harbor/agent.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 35,97-99,112,235-237
+tests/stream-json/compact-dispatch-overtake.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-36
+tests/pi-durable/projection.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 158-165
+packages/oar/src/community/minimax-code/install.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-12
+packages/oar/src/contracts/records.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 192-193
+docs/runtimes/kimi.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 485-487,779-782
+packages/cli/package.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,22-23
+tests/muse/projection.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 119-128
+packages/oar/src/shared/deliver-interrupt.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 16-25,43,49,59-65,67-68,79-93,95,116-117,121-124,139,180,182-189,191-192,204-205,212-213,216-218
+packages/oar/src/runtimes/cursor/run.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 107-114
+packages/oar/src/shared/acp/turns.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 32,34,201,253,267,272,275-288,290-298,300-303,316-319
+  s_1d23843883e5cd::t_a9bc0a79e44e60 320
+packages/oar/src/runtimes/cursor/subprocess/channel.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 27-28,157-164,176-177
+  s_1d23843883e5cd::t_2f37906ad24f78 178
+tests/fixtures/fake-updater.mjs
+  s_1d23843883e5cd::t_92b7e86d89e00b 23-24
+tests/pi-aimock-settings.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-50
+packages/oar/src/community/minimax-code/installation.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-49
+packages/oar/src/observe/session-view.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 184
+packages/oar/src/shared/private-temp.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 60-70,73-77,159-161
+packages/oar/src/shared/stream-json/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 41,196-197,199-203,241-243,262-263,266,270,274-279,281
+tests/withdraw-drain.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-90
+packages/oar/src/community/minimax-code/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-26
+docs/spec/update.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 37-46,79-85
+tests/session-view.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 209
+tests/cli-timeout-option.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-22
+tests/mcp-serve-tools-headers.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-57
+apps/harbor/budget.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 122,175-177,185,189-193
+  s_1d23843883e5cd::t_d8502d36891808 194-195
+docs/spec/manual-compaction.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 189
+packages/oar/src/runtimes/muse/rpc-control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 31,34,36
+packages/cli/src/logout.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,76-77
+docs/runtimes/opencode.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 34,39,1553
+packages/oar/src/runtimes/codex/rpc-control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 45,50,66-67
+experiments/runtime-version-checks/2026-12-10.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-1556
+packages/oar/src/observe/usage.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 48
+packages/oar/src/runtimes/muse/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 222
+packages/oar/src/shared/update.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3-10,16-17,154-160,174-175,179-183
+  s_1d23843883e5cd::t_7debf270ae65f5 184
+tests/deliver-interrupt-races.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-232
+packages/oar/src/runtimes/claude/update.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 247-248
+packages/oar/src/runtimes/codex/tasks.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 9-17,46,50,59-93,96-126
+packages/oar/src/shared/acp/model.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1,69-87
+  s_1d23843883e5cd::t_1bc8c82dee96d5 88
+tests/devin/compaction.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-179
+packages/oar/src/shared/deliver.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,59-72,75-76,78-80,87-90,103-106
+experiments/runtime-version-checks/2026-12-09.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-53
+tests/voyage-close-and-attach-log.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-131
+tests/codex/codex-subagent-tasks.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-181
+tests/list-models-redaction.test.ts
+  s_1d23843883e5cd::t_f8502344984633 9
+  s_1d23843883e5cd::t_92b7e86d89e00b 286
+packages/cli/src/mcp-tools.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 29-47,162-165
+packages/oar/src/shared/held-input.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1,45,48,52-84
+  s_1d23843883e5cd::t_17691ac35b04e8 85
+sea-trial/harness/aimock.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 200-206
+packages/cli/src/runtimes.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 114
+  s_1d23843883e5cd::t_f8502344984633 10
+tests/kimi/kimi-kap-projection.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 154-158
+experiments/opencode-prompt-options.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 149-153
+docs/spec/record-stream.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 828,1266-1272,1312-1334
+sea-trial/harness/minimax-code-aimock.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-54
+packages/oar/src/runtimes/codex/app-server-client.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 205-210
+packages/oar/src/runtimes/cursor/subprocess/child-script.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 129-130,201
+packages/oar/src/runtimes/cursor/subprocess/proxy.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 63-68
+packages/oar/src/runtimes/kimi/kap-projection-state.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 57
+packages/oar/src/shared/session-kernel.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 212
+docs/runtimes/README.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 36
+packages/oar/src/runtimes/claude/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 79-81,88-89
+docs/spec/runtime-matrix.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 382
+  s_1d23843883e5cd::t_34d7cbdbbeaacb 1092
+packages/oar/src/runtimes/bottega/session.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 111,141,151,154,165,169,173-187,189-191,233,252
+docs/spec/subagents.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 124-126
+packages/oar/assets/brands/minimax-code.svg
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-28
+packages/oar/src/runtimes/devin/index.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 14-17
+packages/oar/src/runtimes/pi/rpc/control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 49-56
+tests/factory/factory-projection.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 109-112
+tests/cursor/cursor-abort-edge-cases.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,6,8,72-89
+  s_1d23843883e5cd::t_9aeac22bc56f32 90-93
+packages/oar/src/shared/acp/projection.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 12,260-262,267
+tests/cli-progress.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 113-125
+packages/cli/src/login.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 11
+packages/oar/src/contracts/update.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3-18
+packages/oar/src/observe/observe-agent.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 51,54-59
+tests/stream-json/readback-and-write-rollback.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 1-145
+tests/cli-mcp.test.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 200-214
+packages/oar/assets/brands/NOTICE.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 27
+packages/oar/src/runtimes/bottega/control.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 2,39-43,46,52,78,95,99-105
+packages/oar/src/runtimes/kimi/kap-controls.ts
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,146-149,155,157,250
+docs/design/roadmap.md
+  s_1d23843883e5cd::t_963ddfc5bcfc77 36
+packages/oar/package.json
+  s_1d23843883e5cd::t_92b7e86d89e00b 3,114-115,119-120,137-138
+docs/runtimes/codex.md
+  s_1d23843883e5cd::t_92b7e86d89e00b 68-69,804-818
+pnpm-lock.yaml
+  s_1d23843883e5cd::t_a45c00c18f565e 18-19,21-22,24-25,27-28,30-31,72-73,75-76,115-116,118-119,134-135,137-138,298-299,313-314,317-318,322-323,326-327,331-332,339-340,343-344,347-348,351-352,2175,2222,2224-2225,2230,2232-2233,2247,2252-2253,2274,2279-2280,2300,2304,2306-2311,2341,2343-2345,2347-2348,2368,2370,2373,2375,2377
+sea-trial/vendor/claude-permissions.vendor.test.ts
+  s_1d23843883e5cd::t_a28b6886cf0792 6,9,70-73,139-149
+sea-trial/vendor/failure-classes-acp.vendor.test.ts
+  s_1d23843883e5cd::t_2a428a12e141b3 7,27,48-49,103,162-164
+sea-trial/vendor/kimi-mcp-catalog.vendor.test.ts
+  s_1d23843883e5cd::t_6a8ca0acdc3406 21-23
+sea-trial/vendor/session-fork.vendor.test.ts
+  s_1d23843883e5cd::t_b7bba011c4ac9c 22
+sea-trial/vendor/support/kimi-account-environment.ts
+  s_1d23843883e5cd::t_cf71a12651dd9c 55-57
+sea-trial/vendor/support/kimi-mcp-catalog.ts
+  s_1d23843883e5cd::t_b213ce817604e1 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7ec3ea0412a662ca0755c2b2e83560732f46e223",
+  "prompts": {},
+  "sessions": {
+    "s_1d23843883e5cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e1ca2fc-e587-4ad2-a231-c913530b41ed",
+        "model": "zhipu/glm-5.4"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
