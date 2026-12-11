@@ -1,0 +1,19 @@
+packages/oar/README.md
+  s_1d23843883e5cd::t_7e45fa91c1866b 501
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "264377713c45e2c4cb8a0c4438d8bb90e191ce0f",
+  "prompts": {},
+  "sessions": {
+    "s_1d23843883e5cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e1ca2fc-e587-4ad2-a231-c913530b41ed",
+        "model": "unknown"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
